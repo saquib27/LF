@@ -22,22 +22,22 @@ export const MENTOR_CATEGORIES: MentorCategory[] = [
     id: 'peer-buddy',
     label: 'Peer Buddy',
     prices: [
-      { duration: 30, price: 129 },
-      { duration: 45, price: 149 },
+      { duration: 30, price: 1 },
+      { duration: 45, price: 1 },
     ],
   },
   {
     id: 'young-mentor',
     label: 'Young Mentor',
     prices: [
-      { duration: 45, price: 199 },
+      { duration: 45, price: 1 },
     ],
   },
   {
     id: 'senior-advisory-group',
     label: 'Senior Advisory Group',
     prices: [
-      { duration: 45, price: 299 },
+      { duration: 45, price: 1 },
     ],
   },
 ]
